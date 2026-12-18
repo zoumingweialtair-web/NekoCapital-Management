@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-19 07:51:21 CST",
+  "scan_time": "2026-12-19 07:56:34 CST",
   "market_windows": {
     "US": {
       "market": "US",
       "expected_trading_date": "2026-12-18",
-      "local_time": "2026-12-18 18:51:21 EST (北京 07:51:21)",
+      "local_time": "2026-12-18 18:56:34 EST (北京 07:56:34)",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪美股休市中(EST)",
@@ -13,7 +13,7 @@
     "CN": {
       "market": "CN",
       "expected_trading_date": "2026-12-19",
-      "local_time": "2026-12-19 07:51:21 CST",
+      "local_time": "2026-12-19 07:56:34 CST",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -22,7 +22,7 @@
     "HK": {
       "market": "HK",
       "expected_trading_date": "2026-12-19",
-      "local_time": "2026-12-19 07:51:21 HKT",
+      "local_time": "2026-12-19 07:56:34 HKT",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -45,7 +45,7 @@
       "window": {
         "market": "US",
         "expected_trading_date": "2026-12-18",
-        "local_time": "2026-12-18 18:51:21 EST (北京 07:51:21)",
+        "local_time": "2026-12-18 18:56:34 EST (北京 07:56:34)",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪美股休市中(EST)",
@@ -456,7 +456,7 @@
       "window": {
         "market": "CN",
         "expected_trading_date": "2026-12-19",
-        "local_time": "2026-12-19 07:51:21 CST",
+        "local_time": "2026-12-19 07:56:34 CST",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -755,7 +755,7 @@
       "window": {
         "market": "HK",
         "expected_trading_date": "2026-12-19",
-        "local_time": "2026-12-19 07:51:21 HKT",
+        "local_time": "2026-12-19 07:56:34 HKT",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
