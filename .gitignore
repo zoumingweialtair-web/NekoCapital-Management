@@ -2,4 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+.venv/
 ledger_v1_unified_backup.json
+cloud_futu/futu_daemon_state.json
