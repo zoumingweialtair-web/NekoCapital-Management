@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-18 22:22:46 CST",
+  "scan_time": "2026-12-18 22:27:04 CST",
   "market_windows": {
     "US": {
       "market": "US",
       "expected_trading_date": "2026-12-18",
-      "local_time": "2026-12-18 09:22:46 EST (北京 22:22:46)",
+      "local_time": "2026-12-18 09:27:04 EST (北京 22:27:04)",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪美股休市中(EST)",
@@ -13,7 +13,7 @@
     "CN": {
       "market": "CN",
       "expected_trading_date": "2026-12-18",
-      "local_time": "2026-12-18 22:22:46 CST",
+      "local_time": "2026-12-18 22:27:04 CST",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -22,7 +22,7 @@
     "HK": {
       "market": "HK",
       "expected_trading_date": "2026-12-18",
-      "local_time": "2026-12-18 22:22:46 HKT",
+      "local_time": "2026-12-18 22:27:04 HKT",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -33,19 +33,19 @@
     "CNY_to_CNY": 1.0,
     "USD_to_CNY": 6.6937,
     "HKD_to_CNY": 0.8543,
-    "USD_to_HKD": 7.8353
+    "USD_to_HKD": 7.8354
   },
   "us_vix": {
-    "vix": 20.35,
+    "vix": 20.33,
     "vix3m": 22.01,
-    "term_ratio": 0.925
+    "term_ratio": 0.924
   },
   "markets": {
     "US": {
       "window": {
         "market": "US",
         "expected_trading_date": "2026-12-18",
-        "local_time": "2026-12-18 09:22:46 EST (北京 22:22:46)",
+        "local_time": "2026-12-18 09:27:04 EST (北京 22:27:04)",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪美股休市中(EST)",
@@ -428,7 +428,7 @@
       "window": {
         "market": "CN",
         "expected_trading_date": "2026-12-18",
-        "local_time": "2026-12-18 22:22:46 CST",
+        "local_time": "2026-12-18 22:27:04 CST",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -727,7 +727,7 @@
       "window": {
         "market": "HK",
         "expected_trading_date": "2026-12-18",
-        "local_time": "2026-12-18 22:22:46 HKT",
+        "local_time": "2026-12-18 22:27:04 HKT",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
