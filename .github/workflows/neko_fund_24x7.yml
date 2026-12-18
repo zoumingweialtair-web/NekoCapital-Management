@@ -1,0 +1,92 @@
+name: "🐱 NekoCapital 24x7 Tri-Market Quant Runner"
+
+on:
+  schedule:
+    # ========= 亚太交易时段 (UTC+8 北京/香港时间 周一至周五) =========
+    # 10:45 CST - A股 & 港股早盘硬止损风控巡检
+    - cron: "45 2 * * 1-5"
+    # 13:38 CST - A股 & 港股午盘硬止损风控巡检
+    - cron: "38 5 * * 1-5"
+    # 14:37 & 14:47 CST - A股尾盘决断窗 (双脉冲防 GitHub 排队延迟，内置幂等锁绝不重复下单)
+    - cron: "37 6 * * 1-5"
+    - cron: "47 6 * * 1-5"
+    # 15:38 & 15:52 HKT - 港股尾盘决断窗 & 亚太(A+港)收盘持仓盈利微信日报 (双脉冲防漏)
+    - cron: "38 7 * * 1-5"
+    - cron: "52 7 * * 1-5"
+
+    # ========= 美股常规交易时段 (自动兼容美东夏令时 EDT / 冬令时 EST) =========
+    # 美股开盘窗 (09:36 EDT = 13:36 UTC / 09:36 EST = 14:36 UTC)
+    - cron: "36 13 * * 1-5"
+    - cron: "36 14 * * 1-5"
+    # 美股午盘硬止损风控巡检 (12:15 EST / 13:15 EDT)
+    - cron: "15 17 * * 1-5"
+    # 美股尾盘决断窗 & 三账户日终收盘微信总报 (夏令时 15:38/15:50 EDT = 19:38/19:50 UTC)
+    - cron: "38 19 * * 1-5"
+    - cron: "50 19 * * 1-5"
+    # 美股尾盘决断窗 & 三账户日终收盘微信总报 (冬令时 15:38/15:50 EST = 20:38/20:50 UTC，对应北京次日 04:38/04:50)
+    - cron: "38 20 * * 1-5"
+    - cron: "50 20 * * 1-5"
+
+  workflow_dispatch:
+    inputs:
+      session:
+        description: "运行模式 (首次测试微信推送请选 report_only；日常自动判断选 auto)"
+        required: true
+        default: "report_only"
+        type: choice
+        options:
+          - report_only
+          - auto
+          - cn_tail
+          - hk_close
+          - us_open
+          - us_close
+          - intraday_guard
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neko-capital-ledger-lock
+  cancel-in-progress: false
+
+jobs:
+  quant-paper-trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout NekoCapital Ledger & Engine
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12 (Stdlib Only - Zero pip install)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Execute Tri-Market Strategy & WeChat Notification
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          WECHAT_WEBHOOK_URL: ${{ secrets.WECHAT_WEBHOOK_URL }}
+          WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
+          WXPUSHER_UID: ${{ secrets.WXPUSHER_UID }}
+        run: |
+          SESSION_MODE="${{ github.event.inputs.session || 'auto' }}"
+          python auto_trader.py --session "$SESSION_MODE"
+
+      - name: Persist Updated Ledger to Git History
+        run: |
+          git config user.name "NekoCapital-Quant-Bot"
+          git config user.email "quant-bot@users.noreply.github.com"
+          git add ledger.json latest_scan.json
+          if git diff --cached --quiet; then
+            echo "No ledger changes to commit."
+          else
+            TS=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S CST')
+            git commit -m "📊 [Auto-Ledger] Update NAV & positions at ${TS}"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
