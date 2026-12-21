@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-21 17:41:44 CST",
+  "scan_time": "2026-12-21 21:29:09 CST",
   "market_windows": {
     "US": {
       "market": "US",
       "expected_trading_date": "2026-12-21",
-      "local_time": "2026-12-21 04:41:44 EST (北京 17:41:44)",
+      "local_time": "2026-12-21 08:29:09 EST (北京 21:29:09)",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪美股休市中(EST)",
@@ -13,7 +13,7 @@
     "CN": {
       "market": "CN",
       "expected_trading_date": "2026-12-21",
-      "local_time": "2026-12-21 17:41:44 CST",
+      "local_time": "2026-12-21 21:29:09 CST",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -22,7 +22,7 @@
     "HK": {
       "market": "HK",
       "expected_trading_date": "2026-12-21",
-      "local_time": "2026-12-21 17:41:44 HKT",
+      "local_time": "2026-12-21 21:29:09 HKT",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -31,21 +31,21 @@
   },
   "fx_rates": {
     "CNY_to_CNY": 1.0,
-    "USD_to_CNY": 6.7056,
-    "HKD_to_CNY": 0.8563,
-    "USD_to_HKD": 7.8308
+    "USD_to_CNY": 6.6926,
+    "HKD_to_CNY": 0.8547,
+    "USD_to_HKD": 7.83
   },
   "us_vix": {
-    "vix": 17.77,
+    "vix": 17.33,
     "vix3m": 20.29,
-    "term_ratio": 0.876
+    "term_ratio": 0.854
   },
   "markets": {
     "US": {
       "window": {
         "market": "US",
         "expected_trading_date": "2026-12-21",
-        "local_time": "2026-12-21 04:41:44 EST (北京 17:41:44)",
+        "local_time": "2026-12-21 08:29:09 EST (北京 21:29:09)",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪美股休市中(EST)",
@@ -456,7 +456,7 @@
       "window": {
         "market": "CN",
         "expected_trading_date": "2026-12-21",
-        "local_time": "2026-12-21 17:41:44 CST",
+        "local_time": "2026-12-21 21:29:09 CST",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -784,7 +784,7 @@
       "window": {
         "market": "HK",
         "expected_trading_date": "2026-12-21",
-        "local_time": "2026-12-21 17:41:44 HKT",
+        "local_time": "2026-12-21 21:29:09 HKT",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
