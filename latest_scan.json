@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-25 03:38:45 CST",
+  "scan_time": "2026-12-25 04:13:12 CST",
   "market_windows": {
     "US": {
       "market": "US",
       "expected_trading_date": "2026-12-24",
-      "local_time": "2026-12-24 14:38:45 EST (北京 03:38:45)",
+      "local_time": "2026-12-24 15:13:12 EST (北京 04:13:12)",
       "is_open": true,
       "is_tail_window": false,
       "phase": "🟢美股常规盘交易中(EST)",
@@ -13,7 +13,7 @@
     "CN": {
       "market": "CN",
       "expected_trading_date": "2026-12-25",
-      "local_time": "2026-12-25 03:38:45 CST",
+      "local_time": "2026-12-25 04:13:12 CST",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -22,7 +22,7 @@
     "HK": {
       "market": "HK",
       "expected_trading_date": "2026-12-25",
-      "local_time": "2026-12-25 03:38:45 HKT",
+      "local_time": "2026-12-25 04:13:12 HKT",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -33,7 +33,7 @@
     "CNY_to_CNY": 1.0,
     "USD_to_CNY": 6.6693,
     "HKD_to_CNY": 0.8509,
-    "USD_to_HKD": 7.8381
+    "USD_to_HKD": 7.838
   },
   "us_vix": {
     "vix": 14.82,
@@ -45,7 +45,7 @@
       "window": {
         "market": "US",
         "expected_trading_date": "2026-12-24",
-        "local_time": "2026-12-24 14:38:45 EST (北京 03:38:45)",
+        "local_time": "2026-12-24 15:13:12 EST (北京 04:13:12)",
         "is_open": true,
         "is_tail_window": false,
         "phase": "🟢美股常规盘交易中(EST)",
@@ -484,7 +484,7 @@
       "window": {
         "market": "CN",
         "expected_trading_date": "2026-12-25",
-        "local_time": "2026-12-25 03:38:45 CST",
+        "local_time": "2026-12-25 04:13:12 CST",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -783,7 +783,7 @@
       "window": {
         "market": "HK",
         "expected_trading_date": "2026-12-25",
-        "local_time": "2026-12-25 03:38:45 HKT",
+        "local_time": "2026-12-25 04:13:12 HKT",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
