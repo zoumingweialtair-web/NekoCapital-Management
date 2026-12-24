@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-24 22:19:18 CST",
+  "scan_time": "2026-12-24 22:25:45 CST",
   "market_windows": {
     "US": {
       "market": "US",
       "expected_trading_date": "2026-12-24",
-      "local_time": "2026-12-24 09:19:18 EST (北京 22:19:18)",
+      "local_time": "2026-12-24 09:25:45 EST (北京 22:25:45)",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪美股休市中(EST)",
@@ -13,7 +13,7 @@
     "CN": {
       "market": "CN",
       "expected_trading_date": "2026-12-24",
-      "local_time": "2026-12-24 22:19:18 CST",
+      "local_time": "2026-12-24 22:25:45 CST",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -22,7 +22,7 @@
     "HK": {
       "market": "HK",
       "expected_trading_date": "2026-12-24",
-      "local_time": "2026-12-24 22:19:18 HKT",
+      "local_time": "2026-12-24 22:25:45 HKT",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -33,19 +33,19 @@
     "CNY_to_CNY": 1.0,
     "USD_to_CNY": 6.6684,
     "HKD_to_CNY": 0.8508,
-    "USD_to_HKD": 7.8375
+    "USD_to_HKD": 7.8376
   },
   "us_vix": {
-    "vix": 15.44,
+    "vix": 15.42,
     "vix3m": 19.16,
-    "term_ratio": 0.806
+    "term_ratio": 0.805
   },
   "markets": {
     "US": {
       "window": {
         "market": "US",
         "expected_trading_date": "2026-12-24",
-        "local_time": "2026-12-24 09:19:18 EST (北京 22:19:18)",
+        "local_time": "2026-12-24 09:25:45 EST (北京 22:25:45)",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪美股休市中(EST)",
@@ -484,7 +484,7 @@
       "window": {
         "market": "CN",
         "expected_trading_date": "2026-12-24",
-        "local_time": "2026-12-24 22:19:18 CST",
+        "local_time": "2026-12-24 22:25:45 CST",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -783,7 +783,7 @@
       "window": {
         "market": "HK",
         "expected_trading_date": "2026-12-24",
-        "local_time": "2026-12-24 22:19:18 HKT",
+        "local_time": "2026-12-24 22:25:45 HKT",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -1378,13 +1378,13 @@
       "above_ma200": false,
       "dist_ma200_pct": -5.5,
       "rsi2": 92.5,
-      "atr14": 5.25,
+      "atr14": 5.26,
       "comp_mom_3_6_12_pct": -9.27,
       "ret_12m_pct": -16.27,
       "limit_stretch_entry": 173.47,
       "ma5_take_profit": 170.72,
-      "chandelier_exit": 161.75,
-      "cat_food_stop": 162.97,
+      "chandelier_exit": 161.73,
+      "cat_food_stop": 162.96,
       "signal": "🛡️年线下空头回避"
     },
     {
