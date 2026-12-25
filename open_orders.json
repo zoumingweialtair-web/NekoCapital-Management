@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 23:53:02 CST",
+  "updated_at": "2026-12-26 00:25:47 CST",
   "active_order_count": 12,
   "orders": [
     {
@@ -74,9 +74,9 @@
       "ticker": "300760.SZ",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 >= 185.78 (尾盘>=182.39)",
-      "trigger_price": 185.78,
-      "tail_trigger_price": 182.39,
+      "trigger_cond": "Bid1 >= 186.18 (尾盘>=182.54)",
+      "trigger_price": 186.18,
+      "tail_trigger_price": 182.54,
       "sell_fraction": 0.65,
       "allow_extended_hours": false,
       "t1_locked_today": false
