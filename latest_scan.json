@@ -1,10 +1,10 @@
 {
-  "scan_time": "2026-12-25 07:49:14 CST",
+  "scan_time": "2026-12-25 08:39:04 CST",
   "market_windows": {
     "US": {
       "market": "US",
       "expected_trading_date": "2026-12-24",
-      "local_time": "2026-12-24 18:49:14 EST (北京 07:49:14)",
+      "local_time": "2026-12-24 19:39:04 EST (北京 08:39:04)",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪美股休市中(EST)",
@@ -13,7 +13,7 @@
     "CN": {
       "market": "CN",
       "expected_trading_date": "2026-12-25",
-      "local_time": "2026-12-25 07:49:14 CST",
+      "local_time": "2026-12-25 08:39:04 CST",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -22,7 +22,7 @@
     "HK": {
       "market": "HK",
       "expected_trading_date": "2026-12-25",
-      "local_time": "2026-12-25 07:49:14 HKT",
+      "local_time": "2026-12-25 08:39:04 HKT",
       "is_open": false,
       "is_tail_window": false,
       "phase": "⚪休市中",
@@ -31,9 +31,9 @@
   },
   "fx_rates": {
     "CNY_to_CNY": 1.0,
-    "USD_to_CNY": 6.6693,
-    "HKD_to_CNY": 0.851,
-    "USD_to_HKD": 7.8373
+    "USD_to_CNY": 6.678,
+    "HKD_to_CNY": 0.852,
+    "USD_to_HKD": 7.8376
   },
   "us_vix": {
     "vix": 14.82,
@@ -45,7 +45,7 @@
       "window": {
         "market": "US",
         "expected_trading_date": "2026-12-24",
-        "local_time": "2026-12-24 18:49:14 EST (北京 07:49:14)",
+        "local_time": "2026-12-24 19:39:04 EST (北京 08:39:04)",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪美股休市中(EST)",
@@ -440,13 +440,13 @@
           "above_ma200": true,
           "dist_ma200_pct": 3.6,
           "rsi2": 98.7,
-          "atr14": 13.43,
+          "atr14": 13.44,
           "comp_mom_3_6_12_pct": 4.27,
           "ret_12m_pct": -3.36,
           "limit_stretch_entry": 459.91,
           "ma5_take_profit": 459.33,
-          "chandelier_exit": 461.52,
-          "cat_food_stop": 433.05,
+          "chandelier_exit": 461.51,
+          "cat_food_stop": 433.04,
           "signal": "🔥多头短线超买(只持不追)"
         },
         {
@@ -484,7 +484,7 @@
       "window": {
         "market": "CN",
         "expected_trading_date": "2026-12-25",
-        "local_time": "2026-12-25 07:49:14 CST",
+        "local_time": "2026-12-25 08:39:04 CST",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -783,7 +783,7 @@
       "window": {
         "market": "HK",
         "expected_trading_date": "2026-12-25",
-        "local_time": "2026-12-25 07:49:14 HKT",
+        "local_time": "2026-12-25 08:39:04 HKT",
         "is_open": false,
         "is_tail_window": false,
         "phase": "⚪休市中",
@@ -902,13 +902,13 @@
       "above_ma200": true,
       "dist_ma200_pct": 3.6,
       "rsi2": 98.7,
-      "atr14": 13.43,
+      "atr14": 13.44,
       "comp_mom_3_6_12_pct": 4.27,
       "ret_12m_pct": -3.36,
       "limit_stretch_entry": 459.91,
       "ma5_take_profit": 459.33,
-      "chandelier_exit": 461.52,
-      "cat_food_stop": 433.05,
+      "chandelier_exit": 461.51,
+      "cat_food_stop": 433.04,
       "signal": "🔥多头短线超买(只持不追)"
     },
     {
