@@ -254,8 +254,9 @@ class FutuPaperBroker:
         # 买单取卖一价 Ask1 上浮 0.25% 积极吃单；卖单取买一价 Bid1 下浮 0.25% 积极出货
         base_px = ref_quote.get("ask1", ref_quote["last"]) if is_buy else ref_quote.get("bid1", ref_quote["last"])
         limit_px = round_Order_Price(mkt, base_px * (1.0025 if is_buy else 0.9975))
+        allow_ext = (mkt == "US") and pe.get_market_window_info("US").get("is_extended_hours", False)
 
-        ret, df = ctx.place_order(
+        order_kwargs = dict(
             price=limit_px,
             qty=qty,
             code=f_code,
@@ -265,6 +266,13 @@ class FutuPaperBroker:
             acc_id=acc_id,
             remark=reason[:60],
         )
+        if mkt == "US":
+            order_kwargs["fill_outside_rth"] = bool(allow_ext)
+        try:
+            ret, df = ctx.place_order(**order_kwargs)
+        except TypeError:
+            order_kwargs.pop("fill_outside_rth", None)
+            ret, df = ctx.place_order(**order_kwargs)
         if ret != self.futu.RET_OK:
             print(f"[FUTU_ORDER_ERR] {mkt} {action} {f_code} x{qty} @ {limit_px}: {df}")
             return None
@@ -379,18 +387,18 @@ def run_daemon_loop(host: str, port: int, poll_seconds: int = 15, once_report: b
             bj_dt = bj_now.strftime("%Y-%m-%d")
             et_dt = et_now.strftime("%Y-%m-%d")
 
-            # 1. 秒级盘中硬止损实时巡检 (开盘市场每 15 秒刷腾讯/实时五档盘口，击穿 -2.5xATR 当场斩仓！)
+            # 1. 秒级盘中/美股盘前盘后实时巡检 (每 15 秒刷五档盘口：+2.2xATR保本棘轮 + Bid1硬止损 + MA5限价止盈)
             for mkt in ("CN", "HK", "US"):
                 if mkt not in broker.sim_acc_ids:
                     continue
                 win = pe.get_market_window_info(mkt)
-                if not win["is_open"]:
+                if not (win["is_open"] or (mkt == "US" and win.get("is_extended_hours"))):
                     continue
                 summ = broker.get_account_summary(mkt)
                 if not summ or not summ["positions"]:
                     continue
                 held_tks = [p["yf_ticker"] for p in summ["positions"]]
-                live_quotes = fetch_tencent_realtime_prices(held_tks)
+                live_quotes = pe.fetch_realtime_quotes(held_tks)
                 stock_meta = {s["ticker"]: s for s in cached_scan["all_stocks"] if s["market"] == mkt}
 
                 for p in summ["positions"]:
@@ -400,18 +408,41 @@ def run_daemon_loop(host: str, port: int, poll_seconds: int = 15, once_report: b
                     q = live_quotes.get(tk)
                     if not q:
                         continue
-                    stop_px = d_state["stop_prices"].get(tk) or stock_meta.get(tk, {}).get("cat_food_stop", 0.0)
-                    if stop_px > 0 and q["last"] <= stop_px:
+                    if mkt == "US" and (not win["is_open"]) and q.get("spread_pct", 9.9) > 0.25:
+                        continue
+                    s_info = stock_meta.get(tk, {})
+                    atr_v = s_info.get("atr14", 0.0)
+                    if atr_v > 0 and p["cost_price"] > 0 and q["last"] >= p["cost_price"] + 2.2 * atr_v:
+                        be_px = round(p["cost_price"] * 1.002, 2)
+                        if be_px > d_state["stop_prices"].get(tk, 0.0):
+                            d_state["stop_prices"][tk] = be_px
+                            save_state()
+                    stop_px = d_state["stop_prices"].get(tk) or s_info.get("cat_food_stop", 0.0)
+                    if stop_px > 0 and q["bid1"] <= stop_px:
                         od = broker.place_sim_order(
                             mkt,
                             tk,
                             "SELL",
                             int(p["can_sell_qty"]),
                             q,
-                            f"秒级盘中硬止损触发: 现价{q['last']}<=止损{stop_px}",
+                            f"v3.5秒级盘口硬止损: Bid1({q['bid1']})<=止损({stop_px})",
                         )
                         if od:
                             orders_this_tick.append(od)
+                    elif d_state["cabin_tags"].get(tk) == "SHORT_DIP" and mkt in ("US", "HK") and s_info.get("ma5", 0) > 0 and q["bid1"] >= s_info["ma5"]:
+                        sell_q = max(1, int(p["can_sell_qty"] * 0.65)) if mkt == "US" else int(p["can_sell_qty"])
+                        od = broker.place_sim_order(
+                            mkt,
+                            tk,
+                            "SELL",
+                            sell_q,
+                            q,
+                            f"v3.5实时盘口触达MA5({s_info['ma5']})限价止盈",
+                        )
+                        if od:
+                            orders_this_tick.append(od)
+                            d_state["stop_prices"][tk] = round(p["cost_price"] * 1.0015, 2)
+                            save_state()
 
             # 2. 三大市场尾盘决算窗口自动建仓 & MA5 收盘止盈
             for mkt, m_date in (("CN", bj_dt), ("HK", bj_dt), ("US", et_dt)):

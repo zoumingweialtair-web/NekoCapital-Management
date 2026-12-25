@@ -1,0 +1,447 @@
+{
+  "version": "3.0-regular-5layer-challenger",
+  "fund_name": "🥈 对照组A：v3.0 常规盘五层风控模型 (无盘前盘后/无盘中分批挂单)",
+  "architecture_note": "美股($1,000,000 USD 含盘前盘后)、A股(¥1,000,000 CNY 严守T+1)、港股(HK$1,000,000 HKD) 三账户独立本币核算，五档对手价(Bid1/Ask1)撮合 + 跨资产对冲 + 保本棘轮",
+  "created_at": "2026-12-17 14:09:03",
+  "accounts": {
+    "US": {
+      "account_id": "US",
+      "label": "🇺🇸 美股美元账户",
+      "currency": "USD",
+      "symbol": "$",
+      "initial_capital": 1000000.0,
+      "cash": 419997.9,
+      "peak_equity": 1004045.7,
+      "max_drawdown_pct": -0.01,
+      "positions": {
+        "MA": {
+          "ticker": "MA",
+          "name": "万事达卡",
+          "market": "US",
+          "cabin": "LONG_CORE",
+          "currency": "USD",
+          "shares": 122.1,
+          "avg_price_local": 655.02,
+          "cost_total_local": 80001.93,
+          "last_buy_trading_date": "2026-12-18",
+          "t_plus_1_locked_on": null,
+          "stop_loss_local": 656.33,
+          "stop_25atr_local": 624.11,
+          "take_profit_ma5_local": 647.99,
+          "chandelier_exit_local": 645.06,
+          "thesis": "尾盘确认年线上+17.5%且复合动量+22.63%核心底仓",
+          "breakeven_ratcheted": true
+        },
+        "SGOV": {
+          "ticker": "SGOV",
+          "name": "0-3月美债水库",
+          "market": "US",
+          "cabin": "RESERVOIR",
+          "currency": "USD",
+          "shares": 4985.05,
+          "avg_price_local": 100.2899,
+          "cost_total_local": 500000.17,
+          "last_buy_trading_date": "2026-12-18",
+          "t_plus_1_locked_on": null,
+          "stop_loss_local": 0.0,
+          "stop_25atr_local": 0.0,
+          "take_profit_ma5_local": 100.52,
+          "chandelier_exit_local": 100.54,
+          "thesis": "闲置现金自动停泊本币无风险水库ETF吃票息"
+        }
+      },
+      "trade_history": [
+        {
+          "time": "2026-12-19 05:10:18",
+          "trading_date": "2026-12-18",
+          "window_phase": "🟢美股尾盘决算窗(15:35-16:25 EST)",
+          "action": "BUY",
+          "ticker": "MA",
+          "name": "万事达卡",
+          "cabin": "LONG_CORE",
+          "shares": 122.1,
+          "price_local": 655.02,
+          "currency": "USD",
+          "gross_local": 79977.94,
+          "fee_local": 23.99,
+          "net_cash_change_local": -80001.93,
+          "reason": "尾盘确认年线上+17.5%且复合动量+22.63%核心底仓"
+        },
+        {
+          "time": "2026-12-19 05:10:19",
+          "trading_date": "2026-12-18",
+          "window_phase": "🟢美股尾盘决算窗(15:35-16:25 EST)",
+          "action": "BUY",
+          "ticker": "SGOV",
+          "name": "0-3月美债水库",
+          "cabin": "RESERVOIR",
+          "shares": 4985.05,
+          "price_local": 100.2899,
+          "currency": "USD",
+          "gross_local": 499950.17,
+          "fee_local": 50.0,
+          "net_cash_change_local": -500000.17,
+          "reason": "闲置现金自动停泊本币无风险水库ETF吃票息"
+        }
+      ],
+      "nav_snapshots": [
+        {
+          "time": "2026-12-17 14:09:03",
+          "total_equity": 1000000.0,
+          "nav": 1.0,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "🇺🇸 美股美元账户建账：初始本金 $1,000,000.00 USD 就绪，等待该市场正常交易窗口建仓"
+        },
+        {
+          "time": "2026-12-19 05:10:18",
+          "total_equity": 999976.01,
+          "nav": 1.0,
+          "cash_and_reservoir_pct": 92.0,
+          "note": "BUY MA (尾盘确认年线上+17.5%且复合动量+22.63)"
+        },
+        {
+          "time": "2026-12-19 05:10:19",
+          "total_equity": 999926.01,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 92.0,
+          "note": "BUY SGOV (闲置现金自动停泊本币无风险水库ETF吃票息)"
+        },
+        {
+          "time": "2026-12-19 05:10:19",
+          "total_equity": 999926.01,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 92.0,
+          "note": "🌎 猫粮守护一号 · 美股收盘暨三账户日终盈利总报 (2026-"
+        },
+        {
+          "time": "2026-12-25 16:02:59",
+          "total_equity": 1004045.7,
+          "nav": 1.004,
+          "cash_and_reservoir_pct": 91.7,
+          "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        }
+      ]
+    },
+    "CN": {
+      "account_id": "CN",
+      "label": "🇨🇳 A股人民币账户",
+      "currency": "CNY",
+      "symbol": "¥",
+      "initial_capital": 1000000.0,
+      "cash": 188676.0,
+      "peak_equity": 1006972.0,
+      "max_drawdown_pct": -0.02,
+      "positions": {
+        "511880.SS": {
+          "ticker": "511880.SS",
+          "name": "银华日利货币水库",
+          "market": "CN",
+          "cabin": "RESERVOIR",
+          "currency": "CNY",
+          "shares": 4900.0,
+          "avg_price_local": 101.059,
+          "cost_total_local": 495238.62,
+          "last_buy_trading_date": "2026-12-17",
+          "t_plus_1_locked_on": null,
+          "stop_loss_local": 0.0,
+          "stop_25atr_local": 0.0,
+          "take_profit_ma5_local": 101.06,
+          "chandelier_exit_local": 101.05,
+          "thesis": "A股宽基均在年线下，50%停泊银华日利场内T+0货币水库吃无风险收益"
+        },
+        "000333.SZ": {
+          "ticker": "000333.SZ",
+          "name": "美的集团",
+          "market": "CN",
+          "cabin": "LONG_CORE",
+          "currency": "CNY",
+          "shares": 900.0,
+          "avg_price_local": 92.51,
+          "cost_total_local": 83292.3,
+          "last_buy_trading_date": "2026-12-17",
+          "t_plus_1_locked_on": "2026-12-17",
+          "stop_loss_local": 81.95,
+          "stop_25atr_local": 87.5,
+          "take_profit_ma5_local": 93.39,
+          "chandelier_exit_local": 90.58,
+          "thesis": "14:50尾盘确认：年线上+11.1%且复合动量+15.8%家电出海龙头，8.3%底仓(避开茅台1手超10%红线)"
+        },
+        "600900.SS": {
+          "ticker": "600900.SS",
+          "name": "长江电力",
+          "market": "CN",
+          "cabin": "LONG_CORE",
+          "currency": "CNY",
+          "shares": 2800.0,
+          "avg_price_local": 30.32,
+          "cost_total_local": 84929.96,
+          "last_buy_trading_date": "2026-12-17",
+          "t_plus_1_locked_on": "2026-12-17",
+          "stop_loss_local": 27.81,
+          "stop_25atr_local": 29.05,
+          "take_profit_ma5_local": 30.57,
+          "chandelier_exit_local": 30.72,
+          "thesis": "14:50尾盘确认：水电垄断现金牛稳居年线上+7.4%且RSI2=12.4低位，8.5%核心底仓"
+        },
+        "601088.SS": {
+          "ticker": "601088.SS",
+          "name": "中国神华",
+          "market": "CN",
+          "cabin": "LONG_CORE",
+          "currency": "CNY",
+          "shares": 1500.0,
+          "avg_price_local": 50.08,
+          "cost_total_local": 75150.05,
+          "last_buy_trading_date": "2026-12-17",
+          "t_plus_1_locked_on": "2026-12-17",
+          "stop_loss_local": 46.19,
+          "stop_25atr_local": 47.5,
+          "take_profit_ma5_local": 50.08,
+          "chandelier_exit_local": 49.9,
+          "thesis": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)"
+        },
+        "300760.SZ": {
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "market": "CN",
+          "cabin": "SHORT_DIP",
+          "currency": "CNY",
+          "shares": 400.0,
+          "avg_price_local": 181.71,
+          "cost_total_local": 72713.07,
+          "last_buy_trading_date": "2026-12-17",
+          "t_plus_1_locked_on": "2026-12-17",
+          "stop_loss_local": 160.59,
+          "stop_25atr_local": 170.56,
+          "take_profit_ma5_local": 184.78,
+          "chandelier_exit_local": 176.94,
+          "thesis": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈"
+        }
+      },
+      "trade_history": [
+        {
+          "time": "2026-12-17 14:50:51",
+          "trading_date": "2026-12-17",
+          "window_phase": "🟢尾盘决断窗(14:40-15:00)",
+          "action": "BUY",
+          "ticker": "511880.SS",
+          "name": "银华日利货币水库",
+          "cabin": "RESERVOIR",
+          "shares": 4900.0,
+          "price_local": 101.059,
+          "currency": "CNY",
+          "gross_local": 495189.1,
+          "fee_local": 49.52,
+          "net_cash_change_local": -495238.62,
+          "reason": "A股宽基均在年线下，50%停泊银华日利场内T+0货币水库吃无风险收益"
+        },
+        {
+          "time": "2026-12-17 14:50:54",
+          "trading_date": "2026-12-17",
+          "window_phase": "🟢尾盘决断窗(14:40-15:00)",
+          "action": "BUY",
+          "ticker": "000333.SZ",
+          "name": "美的集团",
+          "cabin": "LONG_CORE",
+          "shares": 900.0,
+          "price_local": 92.51,
+          "currency": "CNY",
+          "gross_local": 83259.0,
+          "fee_local": 33.3,
+          "net_cash_change_local": -83292.3,
+          "reason": "14:50尾盘确认：年线上+11.1%且复合动量+15.8%家电出海龙头，8.3%底仓(避开茅台1手超10%红线)"
+        },
+        {
+          "time": "2026-12-17 14:50:59",
+          "trading_date": "2026-12-17",
+          "window_phase": "🟢尾盘决断窗(14:40-15:00)",
+          "action": "BUY",
+          "ticker": "600900.SS",
+          "name": "长江电力",
+          "cabin": "LONG_CORE",
+          "shares": 2800.0,
+          "price_local": 30.32,
+          "currency": "CNY",
+          "gross_local": 84896.0,
+          "fee_local": 33.96,
+          "net_cash_change_local": -84929.96,
+          "reason": "14:50尾盘确认：水电垄断现金牛稳居年线上+7.4%且RSI2=12.4低位，8.5%核心底仓"
+        },
+        {
+          "time": "2026-12-17 14:51:05",
+          "trading_date": "2026-12-17",
+          "window_phase": "🟢尾盘决断窗(14:40-15:00)",
+          "action": "BUY",
+          "ticker": "601088.SS",
+          "name": "中国神华",
+          "cabin": "LONG_CORE",
+          "shares": 1500.0,
+          "price_local": 50.08,
+          "currency": "CNY",
+          "gross_local": 75120.0,
+          "fee_local": 30.05,
+          "net_cash_change_local": -75150.05,
+          "reason": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)"
+        },
+        {
+          "time": "2026-12-17 14:51:11",
+          "trading_date": "2026-12-17",
+          "window_phase": "🟢尾盘决断窗(14:40-15:00)",
+          "action": "BUY",
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "cabin": "SHORT_DIP",
+          "shares": 400.0,
+          "price_local": 181.71,
+          "currency": "CNY",
+          "gross_local": 72684.0,
+          "fee_local": 29.07,
+          "net_cash_change_local": -72713.07,
+          "reason": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈"
+        }
+      ],
+      "nav_snapshots": [
+        {
+          "time": "2026-12-17 14:09:03",
+          "total_equity": 1000000.0,
+          "nav": 1.0,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "🇨🇳 A股人民币账户建账：初始本金 ¥1,000,000.00 CNY 就绪，等待该市场正常交易窗口建仓"
+        },
+        {
+          "time": "2026-12-17 14:50:52",
+          "total_equity": 999950.48,
+          "nav": 1.0,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "BUY 511880.SS (A股宽基均在年线下，50%停泊银华日利场内T+0)"
+        },
+        {
+          "time": "2026-12-17 14:50:55",
+          "total_equity": 999912.28,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 91.7,
+          "note": "BUY 000333.SZ (14:50尾盘确认：年线上+11.1%且复合动量)"
+        },
+        {
+          "time": "2026-12-17 14:51:00",
+          "total_equity": 999887.32,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 83.2,
+          "note": "BUY 600900.SS (14:50尾盘确认：水电垄断现金牛稳居年线上+7)"
+        },
+        {
+          "time": "2026-12-17 14:51:06",
+          "total_equity": 999856.27,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 75.7,
+          "note": "BUY 601088.SS (14:50尾盘确认：年线上+6.8%且复合动量+)"
+        },
+        {
+          "time": "2026-12-17 14:51:12",
+          "total_equity": 999785.2,
+          "nav": 0.9998,
+          "cash_and_reservoir_pct": 68.4,
+          "note": "BUY 300760.SZ (14:50尾盘确认急跌买点：年线上+11.4%且)"
+        },
+        {
+          "time": "2026-12-19 05:10:19",
+          "total_equity": 1002431.3,
+          "nav": 1.0024,
+          "cash_and_reservoir_pct": 68.2,
+          "note": "🌎 猫粮守护一号 · 美股收盘暨三账户日终盈利总报 (2026-"
+        },
+        {
+          "time": "2026-12-25 16:02:59",
+          "total_equity": 1006972.0,
+          "nav": 1.007,
+          "cash_and_reservoir_pct": 67.9,
+          "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        }
+      ]
+    },
+    "HK": {
+      "account_id": "HK",
+      "label": "🇭🇰 港股港币账户",
+      "currency": "HKD",
+      "symbol": "HK$",
+      "initial_capital": 1000000.0,
+      "cash": 400580.14,
+      "peak_equity": 1001280.14,
+      "max_drawdown_pct": -0.01,
+      "positions": {
+        "3053.HK": {
+          "ticker": "3053.HK",
+          "name": "南方港元货币水库",
+          "market": "HK",
+          "cabin": "RESERVOIR",
+          "currency": "HKD",
+          "shares": 500.0,
+          "avg_price_local": 1198.6,
+          "cost_total_local": 599419.86,
+          "last_buy_trading_date": "2026-12-18",
+          "t_plus_1_locked_on": null,
+          "stop_loss_local": 0.0,
+          "stop_25atr_local": 0.0,
+          "take_profit_ma5_local": 1197.6,
+          "chandelier_exit_local": 1195.84,
+          "thesis": "11:20港股正常早盘：恒指与全池8股均在MA200年线下且无合格买点，60%停泊免印花税南方港元货币ETF吃无风险利息"
+        }
+      },
+      "trade_history": [
+        {
+          "time": "2026-12-18 11:20:06",
+          "trading_date": "2026-12-18",
+          "window_phase": "🟢盘中交易中",
+          "action": "BUY",
+          "ticker": "3053.HK",
+          "name": "南方港元货币水库",
+          "cabin": "RESERVOIR",
+          "shares": 500.0,
+          "price_local": 1198.6,
+          "currency": "HKD",
+          "gross_local": 599300.0,
+          "fee_local": 119.86,
+          "net_cash_change_local": -599419.86,
+          "reason": "11:20港股正常早盘：恒指与全池8股均在MA200年线下且无合格买点，60%停泊免印花税南方港元货币ETF吃无风险利息"
+        }
+      ],
+      "nav_snapshots": [
+        {
+          "time": "2026-12-17 14:09:03",
+          "total_equity": 1000000.0,
+          "nav": 1.0,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "🇭🇰 港股港币账户建账：初始本金 HK$1,000,000.00 HKD 就绪，等待该市场正常交易窗口建仓"
+        },
+        {
+          "time": "2026-12-18 11:20:06",
+          "total_equity": 999880.14,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "BUY 3053.HK (11:20港股正常早盘：恒指与全池8股均在MA2)"
+        },
+        {
+          "time": "2026-12-19 05:10:19",
+          "total_equity": 999905.14,
+          "nav": 0.9999,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "🌎 猫粮守护一号 · 美股收盘暨三账户日终盈利总报 (2026-"
+        },
+        {
+          "time": "2026-12-25 16:02:59",
+          "total_equity": 1001280.14,
+          "nav": 1.0013,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        }
+      ]
+    }
+  },
+  "cloud_exec_log": {
+    "US_TAIL_2026-12-18": "2026-12-19 05:10:18",
+    "US_CLOSE_REPORT_2026-12-18": "2026-12-19 05:10:18",
+    "US_OPEN_2026-12-22": "2026-12-22 22:34:34",
+    "US_OPEN_2026-12-23": "2026-12-23 23:11:34",
+    "US_OPEN_2026-12-24": "2026-12-24 23:06:26"
+  }
+}

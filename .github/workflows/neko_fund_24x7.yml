@@ -1,47 +1,39 @@
-name: "🐱 NekoCapital 24x7 Tri-Market Quant Runner"
+name: "🐱 NekoCapital 24x7 Tri-Market Quant Runner (v3.5 Resident 15s)"
 
 on:
   schedule:
-    # ========= 亚太交易时段 (UTC+8 北京/香港时间 周一至周五) =========
-    # 10:45 CST - A股 & 港股早盘硬止损风控巡检
-    - cron: "45 2 * * 1-5"
-    # 13:38 CST - A股 & 港股午盘硬止损风控巡检
-    - cron: "38 5 * * 1-5"
-    # 14:37 & 14:47 CST - A股尾盘决断窗 (双脉冲防 GitHub 排队延迟，内置幂等锁绝不重复下单)
-    - cron: "37 6 * * 1-5"
-    - cron: "47 6 * * 1-5"
-    # 15:38 & 15:52 HKT - 港股尾盘决断窗 & 亚太(A+港)收盘持仓盈利微信日报 (双脉冲防漏)
-    - cron: "38 7 * * 1-5"
-    - cron: "52 7 * * 1-5"
-
-    # ========= 美股常规交易时段 (自动兼容美东夏令时 EDT / 冬令时 EST) =========
-    # 美股开盘窗 (09:36 EDT = 13:36 UTC / 09:36 EST = 14:36 UTC)
-    - cron: "36 13 * * 1-5"
-    - cron: "36 14 * * 1-5"
-    # 美股午盘硬止损风控巡检 (12:15 EST / 13:15 EDT)
-    - cron: "15 17 * * 1-5"
-    # 美股尾盘决断窗 & 三账户日终收盘微信总报 (夏令时 15:38/15:50 EDT = 19:38/19:50 UTC)
-    - cron: "38 19 * * 1-5"
-    - cron: "50 19 * * 1-5"
-    # 美股尾盘决断窗 & 三账户日终收盘微信总报 (冬令时 15:38/15:50 EST = 20:38/20:50 UTC，对应北京次日 04:38/04:50)
-    - cron: "38 20 * * 1-5"
-    - cron: "50 20 * * 1-5"
+    # ========= 五班全时段接力常驻监听架构 (每班在内存每 15 秒轮询五档 Bid1/Ask1 盘口，单班 <= 5.4h) =========
+    # [第 1 班 · 亚太早盘驻留班] 09:08 CST -> 12:05 CST (覆盖港股POS竞价 + A/港早盘连续交易)
+    - cron: "8 1 * * 1-5"
+    # [第 2 班 · 亚太午盘及双收盘决算驻留班] 12:50 CST -> 16:18 CST (覆盖 A/港午盘 + 14:35 A股尾盘 + 15:35 港股尾盘 + 亚太收盘微信日报)
+    - cron: "50 4 * * 1-5"
+    # [第 3 班 · 亚太收盘兜底 & 美股盘前错杀狙击班(夏令时EDT)] 16:20 CST (04:20 EDT -> 09:27 EDT；冬令时自动执行10秒亚太MOC兜底检查即退)
+    - cron: "20 8 * * 1-5"
+    # [第 3 班(冬令时EST) · 美股盘前错杀狙击驻留班] 04:05 EST (17:05 CST) -> 09:27 EST
+    - cron: "5 9 * * 1-5"
+    # [第 4 班 · 美股常规早午盘驻留班] 09:28 EDT (13:28 UTC) / 09:28 EST (14:28 UTC) -> 14:28 ET
+    - cron: "28 13 * * 1-5"
+    - cron: "28 14 * * 1-5"
+    # [第 5 班 · 美股尾盘决算、日终赛马总报及盘后监听驻留班] 14:30 EDT (18:30 UTC) / 14:30 EST (19:30 UTC) -> 19:55 ET
+    - cron: "30 18 * * 1-5"
+    - cron: "30 19 * * 1-5"
+    # [美股盘后 MOC 兜底脉冲] 16:20 EST / 17:20 EDT
+    - cron: "20 21 * * 1-5"
 
   workflow_dispatch:
     inputs:
       session:
-        description: "运行模式 (首次测试微信推送请选 report_only；日常自动判断选 auto)"
+        description: "运行模式：测试微信选 report_only；外部准点唤醒/开启盘中15秒驻留选 resident_auto；单次快速巡检选 single_auto"
         required: true
         default: "report_only"
         type: choice
         options:
           - report_only
-          - auto
+          - resident_auto
+          - single_auto
           - cn_tail
           - hk_close
-          - us_open
           - us_close
-          - intraday_guard
 
 permissions:
   contents: write
@@ -53,10 +45,10 @@ concurrency:
 jobs:
   quant-paper-trade:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 340
 
     steps:
-      - name: Checkout NekoCapital Ledger & Engine
+      - name: Checkout NekoCapital Ledger & v3.5 Engine
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -66,7 +58,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Execute Tri-Market Strategy & WeChat Notification
+      - name: Run v3.5 Resident 15s Listener & Parallel Strategy Arena
         env:
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
@@ -74,19 +66,29 @@ jobs:
           WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
           WXPUSHER_UID: ${{ secrets.WXPUSHER_UID }}
         run: |
-          SESSION_MODE="${{ github.event.inputs.session || 'auto' }}"
-          python auto_trader.py --session "$SESSION_MODE"
+          MODE="${{ github.event.inputs.session || 'resident_auto' }}"
+          echo "Launching NekoCapital v3.5 runner in mode: $MODE"
+          if [ "$MODE" = "report_only" ]; then
+            python auto_trader.py --session report_only
+          elif [ "$MODE" = "single_auto" ] || [ "$MODE" = "cn_tail" ] || [ "$MODE" = "hk_close" ] || [ "$MODE" = "us_close" ]; then
+            SPEC_SESS="$MODE"
+            if [ "$MODE" = "single_auto" ]; then SPEC_SESS="auto"; fi
+            python auto_trader.py --session "$SPEC_SESS"
+          else
+            python live_resident_runner.py --shift auto --max-minutes 320 --poll-seconds 15 --git-sync
+          fi
 
-      - name: Persist Updated Ledger to Git History
+      - name: Final Persist of Ledger, Virtual Orderbook & Arena State
         run: |
           git config user.name "NekoCapital-Quant-Bot"
           git config user.email "quant-bot@users.noreply.github.com"
-          git add ledger.json latest_scan.json
+          git add -- ledger.json open_orders.json arena
           if git diff --cached --quiet; then
-            echo "No ledger changes to commit."
+            echo "No ledger/orderbook changes to commit (skipping scan-timestamp-only noise)."
           else
+            git add -- latest_scan.json || true
             TS=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S CST')
-            git commit -m "📊 [Auto-Ledger] Update NAV & positions at ${TS}"
+            git commit -m "📊 [Auto-Ledger v3.5] Sync NAV, Arena & Orderbook at ${TS}"
             git pull --rebase origin main || true
             git push origin HEAD:main
           fi
