@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 07:30:17 CST",
+  "updated_at": "2026-12-26 09:19:06 CST",
   "active_order_count": 12,
   "orders": [
     {
@@ -144,10 +144,10 @@
       "ticker": "WMT",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "118.2 <= Ask1 <= 121.89 & Spread<=0.25%",
-      "buy_zone_low": 118.2,
-      "buy_zone_high": 121.89,
-      "ref_prev_close": 124.47,
+      "trigger_cond": "118.44 <= Ask1 <= 122.13 & Spread<=0.25%",
+      "buy_zone_low": 118.44,
+      "buy_zone_high": 122.13,
+      "ref_prev_close": 124.71,
       "ref_atr14": 2.24,
       "allow_extended_hours": true
     },
@@ -158,10 +158,10 @@
       "ticker": "SPGI",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "443.45 <= Ask1 <= 459.66 & Spread<=0.25%",
-      "buy_zone_low": 443.45,
-      "buy_zone_high": 459.66,
-      "ref_prev_close": 470.95,
+      "trigger_cond": "442.65 <= Ask1 <= 458.86 & Spread<=0.25%",
+      "buy_zone_low": 442.65,
+      "buy_zone_high": 458.86,
+      "ref_prev_close": 470.15,
       "ref_atr14": 9.82,
       "allow_extended_hours": true
     }
