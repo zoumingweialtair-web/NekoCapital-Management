@@ -12,7 +12,7 @@
       "initial_capital": 1000000.0,
       "cash": 8429.62,
       "peak_equity": 1004045.7,
-      "max_drawdown_pct": -0.04,
+      "max_drawdown_pct": -0.06,
       "positions": {
         "MA": {
           "ticker": "MA",
