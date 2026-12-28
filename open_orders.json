@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 04:36:46 CST",
+  "updated_at": "2026-12-29 04:37:04 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -209,11 +209,11 @@
       "ticker": "WMT",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "118.77 <= Ask1 <= 122.27 & Spread<=0.25%",
-      "buy_zone_low": 118.77,
-      "buy_zone_high": 122.27,
+      "trigger_cond": "118.75 <= Ask1 <= 122.26 & Spread<=0.25%",
+      "buy_zone_low": 118.75,
+      "buy_zone_high": 122.26,
       "ref_prev_close": 124.71,
-      "ref_atr14": 2.12,
+      "ref_atr14": 2.13,
       "allow_extended_hours": true
     },
     {
