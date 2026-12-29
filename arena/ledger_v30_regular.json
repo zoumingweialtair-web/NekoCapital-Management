@@ -418,7 +418,7 @@
       "initial_capital": 1000000.0,
       "cash": 188676.0,
       "peak_equity": 1007686.2,
-      "max_drawdown_pct": -0.02,
+      "max_drawdown_pct": -0.61,
       "positions": {
         "511880.SS": {
           "ticker": "511880.SS",
@@ -654,7 +654,7 @@
       "symbol": "HK$",
       "initial_capital": 1000000.0,
       "cash": 400580.14,
-      "peak_equity": 1002205.14,
+      "peak_equity": 1003180.14,
       "max_drawdown_pct": -0.01,
       "positions": {
         "3053.HK": {
