@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 21:07:50 CST",
+  "updated_at": "2026-12-29 22:18:12 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -189,20 +189,6 @@
       "allow_extended_hours": true
     },
     {
-      "order_id": "GAP_WATCH_US_SPGI",
-      "type": "PREMARKET_GAP_FADE_WATCH",
-      "market": "US",
-      "ticker": "SPGI",
-      "cabin": "GAP_FADE",
-      "action": "BUY",
-      "trigger_cond": "444.67 <= Ask1 <= 459.95 & Spread<=0.25%",
-      "buy_zone_low": 444.67,
-      "buy_zone_high": 459.95,
-      "ref_prev_close": 470.6,
-      "ref_atr14": 9.26,
-      "allow_extended_hours": true
-    },
-    {
       "order_id": "GAP_WATCH_US_WMT",
       "type": "PREMARKET_GAP_FADE_WATCH",
       "market": "US",
@@ -214,6 +200,20 @@
       "buy_zone_high": 121.88,
       "ref_prev_close": 124.33,
       "ref_atr14": 2.13,
+      "allow_extended_hours": true
+    },
+    {
+      "order_id": "GAP_WATCH_US_SPGI",
+      "type": "PREMARKET_GAP_FADE_WATCH",
+      "market": "US",
+      "ticker": "SPGI",
+      "cabin": "GAP_FADE",
+      "action": "BUY",
+      "trigger_cond": "444.67 <= Ask1 <= 459.95 & Spread<=0.25%",
+      "buy_zone_low": 444.67,
+      "buy_zone_high": 459.95,
+      "ref_prev_close": 470.6,
+      "ref_atr14": 9.26,
       "allow_extended_hours": true
     },
     {
