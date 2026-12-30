@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 08:48:41 CST",
+  "updated_at": "2026-12-30 08:55:31 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -181,10 +181,10 @@
       "ticker": "AAPL",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "326.29 <= Ask1 <= 336.37 & Spread<=0.25%",
-      "buy_zone_low": 326.29,
-      "buy_zone_high": 336.37,
-      "ref_prev_close": 343.4,
+      "trigger_cond": "325.81 <= Ask1 <= 335.89 & Spread<=0.25%",
+      "buy_zone_low": 325.81,
+      "buy_zone_high": 335.89,
+      "ref_prev_close": 342.92,
       "ref_atr14": 6.11,
       "allow_extended_hours": true
     },
