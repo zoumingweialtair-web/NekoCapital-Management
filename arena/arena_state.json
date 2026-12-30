@@ -18,7 +18,7 @@
       "post_exit_chg_pct": 0.14,
       "mfe_missed_upside_pct": 0.14,
       "mae_avoided_drop_pct": 0.0,
-      "days_tracked": 0
+      "days_tracked": 1
     }
   ]
 }
