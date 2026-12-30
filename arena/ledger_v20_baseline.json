@@ -266,7 +266,7 @@
       "currency": "CNY",
       "symbol": "¥",
       "initial_capital": 1000000.0,
-      "cash": 188676.0,
+      "cash": 11188.37,
       "peak_equity": 1007686.2,
       "max_drawdown_pct": -0.61,
       "positions": {
@@ -340,22 +340,24 @@
           "thesis": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)",
           "breakeven_ratcheted": true
         },
-        "300760.SZ": {
-          "ticker": "300760.SZ",
-          "name": "迈瑞医疗",
+        "515180.SS": {
+          "ticker": "515180.SS",
+          "name": "中证红利ETF",
           "market": "CN",
-          "cabin": "SHORT_DIP",
+          "cabin": "LONG_CORE",
           "currency": "CNY",
-          "shares": 400.0,
-          "avg_price_local": 181.71,
-          "cost_total_local": 72713.07,
-          "last_buy_trading_date": "2026-12-17",
-          "t_plus_1_locked_on": "2026-12-17",
-          "stop_loss_local": 160.59,
-          "stop_25atr_local": 170.56,
-          "take_profit_ma5_local": 184.78,
-          "chandelier_exit_local": 176.94,
-          "thesis": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈"
+          "shares": 178400.0,
+          "avg_price_local": 1.409,
+          "cost_total_local": 251441.01,
+          "last_buy_trading_date": "2026-12-30",
+          "t_plus_1_locked_on": "2026-12-30",
+          "stop_loss_local": 1.37,
+          "stop_25atr_local": 1.37,
+          "take_profit_ma5_local": 1.39,
+          "chandelier_exit_local": 1.37,
+          "partial_tp_done": false,
+          "breakeven_ratcheted": false,
+          "thesis": "v2.0宽基底仓"
         }
       },
       "trade_history": [
@@ -438,6 +440,48 @@
           "fee_local": 29.07,
           "net_cash_change_local": -72713.07,
           "reason": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈"
+        },
+        {
+          "time": "2026-12-30 14:35:15",
+          "trading_date": "2026-12-30",
+          "window_phase": "🟢A股尾盘决断窗(14:35-15:05)",
+          "exec_mode": "BID1_COUNTERPARTY",
+          "action": "SELL",
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "cabin": "SHORT_DIP",
+          "shares": 400.0,
+          "sold_all": true,
+          "price_local": 185.05,
+          "bid1_at_fill": 185.05,
+          "ask1_at_fill": 185.12,
+          "spread_pct_at_fill": 0.0378,
+          "currency": "CNY",
+          "gross_local": 74020.0,
+          "fee_local": 66.62,
+          "net_cash_change_local": 73953.38,
+          "realized_pnl_local": 1240.31,
+          "reason": "v2.0尾盘MA5止盈"
+        },
+        {
+          "time": "2026-12-30 14:35:17",
+          "trading_date": "2026-12-30",
+          "window_phase": "🟢A股尾盘决断窗(14:35-15:05)",
+          "exec_mode": "ASK1_COUNTERPARTY",
+          "action": "BUY",
+          "ticker": "515180.SS",
+          "name": "中证红利ETF",
+          "cabin": "LONG_CORE",
+          "shares": 178400.0,
+          "price_local": 1.409,
+          "bid1_at_fill": 1.408,
+          "ask1_at_fill": 1.409,
+          "spread_pct_at_fill": 0.071,
+          "currency": "CNY",
+          "gross_local": 251365.6,
+          "fee_local": 75.41,
+          "net_cash_change_local": -251441.01,
+          "reason": "v2.0宽基底仓"
         }
       ],
       "nav_snapshots": [
@@ -496,6 +540,20 @@
           "nav": 1.007,
           "cash_and_reservoir_pct": 67.9,
           "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        },
+        {
+          "time": "2026-12-30 14:35:15",
+          "total_equity": 1005896.98,
+          "nav": 1.0059,
+          "cash_and_reservoir_pct": 74.8,
+          "note": "SELL 300760.SZ (v2.0尾盘MA5止盈)"
+        },
+        {
+          "time": "2026-12-30 14:35:18",
+          "total_equity": 1005671.17,
+          "nav": 1.0057,
+          "cash_and_reservoir_pct": 49.9,
+          "note": "BUY 515180.SS (v2.0宽基底仓)"
         }
       ]
     },

@@ -416,7 +416,7 @@
       "currency": "CNY",
       "symbol": "¥",
       "initial_capital": 1000000.0,
-      "cash": 188676.0,
+      "cash": 188551.79,
       "peak_equity": 1007686.2,
       "max_drawdown_pct": -0.61,
       "positions": {
@@ -494,18 +494,20 @@
           "ticker": "300760.SZ",
           "name": "迈瑞医疗",
           "market": "CN",
-          "cabin": "SHORT_DIP",
+          "cabin": "LONG_CORE",
           "currency": "CNY",
           "shares": 400.0,
-          "avg_price_local": 181.71,
-          "cost_total_local": 72713.07,
-          "last_buy_trading_date": "2026-12-17",
-          "t_plus_1_locked_on": "2026-12-17",
-          "stop_loss_local": 160.59,
-          "stop_25atr_local": 170.56,
-          "take_profit_ma5_local": 184.78,
-          "chandelier_exit_local": 176.94,
-          "thesis": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈"
+          "avg_price_local": 185.08,
+          "cost_total_local": 74061.61,
+          "last_buy_trading_date": "2026-12-30",
+          "t_plus_1_locked_on": "2026-12-30",
+          "stop_loss_local": 160.67,
+          "stop_25atr_local": 174.12,
+          "take_profit_ma5_local": 182.79,
+          "chandelier_exit_local": 177.17,
+          "partial_tp_done": false,
+          "breakeven_ratcheted": false,
+          "thesis": "夏普四因子(0.95)领跑且年线上+13.5% | 1/ATR风险平价=8.1%(ATR%=2.37%, maxCorr=0.00, volScale=1.00)"
         }
       },
       "trade_history": [
@@ -588,6 +590,48 @@
           "fee_local": 29.07,
           "net_cash_change_local": -72713.07,
           "reason": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈"
+        },
+        {
+          "time": "2026-12-30 14:35:09",
+          "trading_date": "2026-12-30",
+          "window_phase": "🟢A股尾盘决断窗(14:35-15:05)",
+          "exec_mode": "BID1_COUNTERPARTY",
+          "action": "SELL",
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "cabin": "SHORT_DIP",
+          "shares": 400.0,
+          "sold_all": true,
+          "price_local": 185.01,
+          "bid1_at_fill": 185.01,
+          "ask1_at_fill": 185.08,
+          "spread_pct_at_fill": 0.0378,
+          "currency": "CNY",
+          "gross_local": 74004.0,
+          "fee_local": 66.6,
+          "net_cash_change_local": 73937.4,
+          "realized_pnl_local": 1224.33,
+          "reason": "短线接针达标 MA5(182.75) 止盈落袋"
+        },
+        {
+          "time": "2026-12-30 14:35:12",
+          "trading_date": "2026-12-30",
+          "window_phase": "🟢A股尾盘决断窗(14:35-15:05)",
+          "exec_mode": "ASK1_COUNTERPARTY",
+          "action": "BUY",
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "cabin": "LONG_CORE",
+          "shares": 400.0,
+          "price_local": 185.08,
+          "bid1_at_fill": 185.01,
+          "ask1_at_fill": 185.08,
+          "spread_pct_at_fill": 0.0378,
+          "currency": "CNY",
+          "gross_local": 74032.0,
+          "fee_local": 29.61,
+          "net_cash_change_local": -74061.61,
+          "reason": "夏普四因子(0.95)领跑且年线上+13.5% | 1/ATR风险平价=8.1%(ATR%=2.37%, maxCorr=0.00, volScale=1.00)"
         }
       ],
       "nav_snapshots": [
@@ -646,6 +690,20 @@
           "nav": 1.007,
           "cash_and_reservoir_pct": 67.9,
           "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        },
+        {
+          "time": "2026-12-30 14:35:10",
+          "total_equity": 1005880.1,
+          "nav": 1.0059,
+          "cash_and_reservoir_pct": 74.8,
+          "note": "SELL 300760.SZ (短线接针达标 MA5(182.75) 止盈落袋)"
+        },
+        {
+          "time": "2026-12-30 14:35:12",
+          "total_equity": 1005838.49,
+          "nav": 1.0058,
+          "cash_and_reservoir_pct": 67.5,
+          "note": "BUY 300760.SZ (夏普四因子(0.95)领跑且年线上+13.5% )"
         }
       ]
     },

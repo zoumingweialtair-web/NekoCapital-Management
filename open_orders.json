@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:39:52 CST",
+  "updated_at": "2026-12-30 14:35:18 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -126,23 +126,22 @@
       "ticker": "300760.SZ",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 <= 160.59",
-      "trigger_price": 160.59,
+      "trigger_cond": "Bid1 <= 181.98",
+      "trigger_price": 181.98,
       "sell_fraction": 1.0,
       "allow_extended_hours": false,
       "t1_locked_today": false
     },
     {
-      "order_id": "TP65_CN_300760.SZ",
-      "type": "RESTING_LIMIT_TP_65",
+      "order_id": "TP35_TRAIL_CN_300760.SZ",
+      "type": "RESTING_TRAIL_35",
       "market": "CN",
       "ticker": "300760.SZ",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 >= 186.01 (尾盘>=182.55)",
-      "trigger_price": 186.01,
-      "tail_trigger_price": 182.55,
-      "sell_fraction": 0.65,
+      "trigger_cond": "RSI2 >= 86 or Bid1 <= 181.4708",
+      "trigger_price": 181.4708,
+      "sell_fraction": 1.0,
       "allow_extended_hours": false,
       "t1_locked_today": false
     },
