@@ -33,7 +33,8 @@ from typing import Dict, List, Optional, Tuple
 import notifier
 import portfolio_engine as pe
 
-sys.stdout.reconfigure(encoding="utf-8")
+if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
 OPEN_ORDERS_PATH = os.path.join(pe.BASE_DIR, "open_orders.json")
 ARENA_DIR = os.path.join(pe.BASE_DIR, "arena")
@@ -100,6 +101,9 @@ def load_open_orders() -> Dict:
 def save_open_orders(orders_obj: Dict, dry_run: bool = False) -> None:
     if dry_run:
         return
+    existing = load_open_orders()
+    if existing.get("orders") == orders_obj.get("orders") and os.path.exists(OPEN_ORDERS_PATH):
+        return  # 挂单内容完全一致时不刷新时间戳，彻底杜绝空 git diff
     with open(OPEN_ORDERS_PATH, "w", encoding="utf-8") as f:
         json.dump(orders_obj, f, indent=2, ensure_ascii=False)
 

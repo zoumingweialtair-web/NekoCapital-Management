@@ -36,7 +36,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Dict, List, Optional, Tuple
 
-sys.stdout.reconfigure(encoding="utf-8")
+if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 LEDGER_PATH = os.path.join(BASE_DIR, "ledger.json")
@@ -258,7 +259,7 @@ def get_market_window_info(mkt: str, utc_now: Optional[datetime.datetime] = None
         in_afternoon = is_weekday and (13 * 60 <= hm <= 16 * 60 + 10)
         in_tail = is_weekday and (15 * 60 + 35 <= hm <= 16 * 60 + 10)
         in_moc_catchup = is_weekday and (16 * 60 + 11 <= hm <= 16 * 60 + 35)
-        in_report_window = is_weekday and (15 * 60 + 45 <= hm <= 21 * 60)
+        in_report_window = is_weekday and (16 * 60 + 8 <= hm <= 21 * 60)
         is_open = in_morning or in_afternoon
         if in_tail:
             phase = "🟢港股尾盘/CAS收市竞价窗(15:35-16:10)"
@@ -295,7 +296,7 @@ def get_market_window_info(mkt: str, utc_now: Optional[datetime.datetime] = None
     in_tail = is_weekday and (15 * 60 + 35 <= hm <= 16 * 60 + 5)
     is_post = is_weekday and (16 * 60 + 6 <= hm <= 20 * 60)
     in_moc_catchup = is_weekday and (16 * 60 + 6 <= hm <= 16 * 60 + 35)
-    in_report_window = is_weekday and (15 * 60 + 45 <= hm <= 21 * 60 + 30)
+    in_report_window = is_weekday and (16 * 60 + 5 <= hm <= 21 * 60 + 30)
 
     if in_tail:
         phase = f"🟢美股尾盘决算窗(15:35-16:05 {et_tz})"

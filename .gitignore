@@ -1,7 +1,7 @@
+# 本机运行态临时文件与私有配置 (严禁上传公有仓库)
+logs/
+local_daemon_status.json
+local_config.json
 __pycache__/
 *.pyc
-.DS_Store
-.env
 .venv/
-ledger_v1_unified_backup.json
-cloud_futu/futu_daemon_state.json
