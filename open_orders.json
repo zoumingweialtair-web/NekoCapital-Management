@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:55:44 CST",
+  "updated_at": "2026-12-30 11:39:00 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -139,9 +139,9 @@
       "ticker": "300760.SZ",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 >= 185.73 (尾盘>=182.35)",
-      "trigger_price": 185.73,
-      "tail_trigger_price": 182.35,
+      "trigger_cond": "Bid1 >= 186.07 (尾盘>=182.61)",
+      "trigger_price": 186.07,
+      "tail_trigger_price": 182.61,
       "sell_fraction": 0.65,
       "allow_extended_hours": false,
       "t1_locked_today": false
@@ -153,11 +153,11 @@
       "ticker": "BRK-B",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "570.58 <= Ask1 <= 582.54 & Spread<=0.25%",
-      "buy_zone_low": 570.58,
-      "buy_zone_high": 582.54,
+      "trigger_cond": "570.8 <= Ask1 <= 582.63 & Spread<=0.25%",
+      "buy_zone_low": 570.8,
+      "buy_zone_high": 582.63,
       "ref_prev_close": 590.88,
-      "ref_atr14": 7.25,
+      "ref_atr14": 7.17,
       "allow_extended_hours": true
     },
     {
@@ -167,11 +167,11 @@
       "ticker": "COST",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "1009.85 <= Ask1 <= 1037.53 & Spread<=0.25%",
-      "buy_zone_low": 1009.85,
-      "buy_zone_high": 1037.53,
+      "trigger_cond": "1011.13 <= Ask1 <= 1038.06 & Spread<=0.25%",
+      "buy_zone_low": 1011.13,
+      "buy_zone_high": 1038.06,
       "ref_prev_close": 1056.83,
-      "ref_atr14": 16.78,
+      "ref_atr14": 16.32,
       "allow_extended_hours": true
     },
     {
@@ -181,11 +181,11 @@
       "ticker": "AAPL",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "325.68 <= Ask1 <= 336.12 & Spread<=0.25%",
-      "buy_zone_low": 325.68,
-      "buy_zone_high": 336.12,
+      "trigger_cond": "326.29 <= Ask1 <= 336.37 & Spread<=0.25%",
+      "buy_zone_low": 326.29,
+      "buy_zone_high": 336.37,
       "ref_prev_close": 343.4,
-      "ref_atr14": 6.33,
+      "ref_atr14": 6.11,
       "allow_extended_hours": true
     },
     {
@@ -195,11 +195,11 @@
       "ticker": "WMT",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "118.65 <= Ask1 <= 122.16 & Spread<=0.25%",
-      "buy_zone_low": 118.65,
-      "buy_zone_high": 122.16,
+      "trigger_cond": "118.84 <= Ask1 <= 122.24 & Spread<=0.25%",
+      "buy_zone_low": 118.84,
+      "buy_zone_high": 122.24,
       "ref_prev_close": 124.61,
-      "ref_atr14": 2.13,
+      "ref_atr14": 2.06,
       "allow_extended_hours": true
     },
     {
@@ -209,11 +209,11 @@
       "ticker": "SPGI",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "445.12 <= Ask1 <= 460.4 & Spread<=0.25%",
-      "buy_zone_low": 445.12,
-      "buy_zone_high": 460.4,
+      "trigger_cond": "446.05 <= Ask1 <= 460.78 & Spread<=0.25%",
+      "buy_zone_low": 446.05,
+      "buy_zone_high": 460.78,
       "ref_prev_close": 471.05,
-      "ref_atr14": 9.26,
+      "ref_atr14": 8.93,
       "allow_extended_hours": true
     },
     {
@@ -223,11 +223,11 @@
       "ticker": "AMZN",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "256.97 <= Ask1 <= 267.0 & Spread<=0.25%",
-      "buy_zone_low": 256.97,
-      "buy_zone_high": 267.0,
+      "trigger_cond": "257.78 <= Ask1 <= 267.33 & Spread<=0.25%",
+      "buy_zone_low": 257.78,
+      "buy_zone_high": 267.33,
       "ref_prev_close": 273.99,
-      "ref_atr14": 6.08,
+      "ref_atr14": 5.79,
       "allow_extended_hours": true
     }
   ]

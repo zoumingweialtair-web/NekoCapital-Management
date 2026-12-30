@@ -518,11 +518,12 @@
           "cost_total_local": 75150.05,
           "last_buy_trading_date": "2026-12-17",
           "t_plus_1_locked_on": "2026-12-17",
-          "stop_loss_local": 46.19,
+          "stop_loss_local": 50.18,
           "stop_25atr_local": 47.5,
           "take_profit_ma5_local": 50.08,
           "chandelier_exit_local": 49.9,
-          "thesis": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)"
+          "thesis": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)",
+          "breakeven_ratcheted": true
         },
         "300760.SZ": {
           "ticker": "300760.SZ",
@@ -726,7 +727,7 @@
       "initial_capital": 1000000.0,
       "cash": 400580.14,
       "peak_equity": 1003180.14,
-      "max_drawdown_pct": -0.01,
+      "max_drawdown_pct": -0.08,
       "positions": {
         "3053.HK": {
           "ticker": "3053.HK",
