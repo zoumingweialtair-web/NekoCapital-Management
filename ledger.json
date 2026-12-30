@@ -12,7 +12,7 @@
       "initial_capital": 1000000.0,
       "cash": 2737.37,
       "peak_equity": 1004045.7,
-      "max_drawdown_pct": -0.07,
+      "max_drawdown_pct": -0.34,
       "positions": {
         "MA": {
           "ticker": "MA",
@@ -435,6 +435,13 @@
           "nav": 1.0034,
           "cash_and_reservoir_pct": 38.2,
           "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        },
+        {
+          "time": "2026-12-30 08:48:42",
+          "total_equity": 1000589.54,
+          "nav": 1.0006,
+          "cash_and_reservoir_pct": 38.3,
+          "note": "🌎 猫粮守护一号(v3.5) · 美股收盘暨三账户日终赛马总报 "
         }
       ]
     },
@@ -700,6 +707,13 @@
           "nav": 1.0015,
           "cash_and_reservoir_pct": 67.8,
           "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        },
+        {
+          "time": "2026-12-30 08:48:42",
+          "total_equity": 1001545.6,
+          "nav": 1.0015,
+          "cash_and_reservoir_pct": 67.8,
+          "note": "🌎 猫粮守护一号(v3.5) · 美股收盘暨三账户日终赛马总报 "
         }
       ]
     },
@@ -710,7 +724,7 @@
       "symbol": "HK$",
       "initial_capital": 1000000.0,
       "cash": 400580.14,
-      "peak_equity": 1003105.14,
+      "peak_equity": 1003180.14,
       "max_drawdown_pct": -0.01,
       "positions": {
         "3053.HK": {
@@ -805,6 +819,13 @@
           "nav": 1.0031,
           "cash_and_reservoir_pct": 100.0,
           "note": "📊 猫粮守护一号(v3.5) · A股&港股收盘盈利与赛马日报 "
+        },
+        {
+          "time": "2026-12-30 08:48:42",
+          "total_equity": 1003180.14,
+          "nav": 1.0032,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "🌎 猫粮守护一号(v3.5) · 美股收盘暨三账户日终赛马总报 "
         }
       ]
     }
@@ -820,6 +841,7 @@
     "US_TAIL_2026-12-28": "2026-12-29 04:35:06",
     "US_CLOSE_REPORT_2026-12-28": "2026-12-29 04:45:00",
     "HK_TAIL_2026-12-29": "2026-12-29 16:16:22 (MOC_CATCHUP)",
-    "ASIA_CLOSE_REPORT_2026-12-29": "2026-12-29 16:16:22"
+    "ASIA_CLOSE_REPORT_2026-12-29": "2026-12-29 16:16:22",
+    "US_CLOSE_REPORT_2026-12-29": "2026-12-30 08:48:40"
   }
 }
