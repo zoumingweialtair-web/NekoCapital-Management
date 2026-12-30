@@ -175,7 +175,7 @@ def git_sync_to_cloud(commit_reason: str) -> bool:
         bj_ts = pe.get_beijing_now().strftime("%Y-%m-%d %H:%M:%S CST")
         msg = f"🖥️ [Local-24x7 v3.5] {commit_reason} ({bj_ts})"
         subprocess.run(["git", "commit", "-m", msg], cwd=pe.BASE_DIR, check=True, capture_output=True)
-        subprocess.run(["git", "pull", "--rebase", "-X", "ours", "origin", "main"], cwd=pe.BASE_DIR, check=False, capture_output=True)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "-X", "ours", "origin", "main"], cwd=pe.BASE_DIR, check=False, capture_output=True)
         push_res = subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=pe.BASE_DIR, check=False, capture_output=True)
         if push_res.returncode == 0:
             log_msg(f"☁️ 已同步备份最新账本/通知至 GitHub: {msg}")
@@ -275,7 +275,7 @@ def run_24x7_forever(active_poll_seconds: int = 15, idle_poll_seconds: int = 45,
 
     # 启动时先拉取一次远端最新账本，完成首轮全市场技术扫描与挂单簿对齐
     try:
-        subprocess.run(["git", "pull", "--rebase", "-X", "ours", "origin", "main"], cwd=pe.BASE_DIR, check=False, capture_output=True)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "-X", "ours", "origin", "main"], cwd=pe.BASE_DIR, check=False, capture_output=True)
     except Exception:
         pass
 
