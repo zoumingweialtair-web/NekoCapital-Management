@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:39:00 CST",
+  "updated_at": "2026-12-30 11:39:52 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -113,8 +113,8 @@
       "ticker": "601088.SS",
       "cabin": "LONG_CORE",
       "action": "SELL",
-      "trigger_cond": "Bid1 <= 46.19",
-      "trigger_price": 46.19,
+      "trigger_cond": "Bid1 <= 50.18",
+      "trigger_price": 50.18,
       "sell_fraction": 1.0,
       "allow_extended_hours": false,
       "t1_locked_today": false
@@ -139,9 +139,9 @@
       "ticker": "300760.SZ",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 >= 186.07 (尾盘>=182.61)",
-      "trigger_price": 186.07,
-      "tail_trigger_price": 182.61,
+      "trigger_cond": "Bid1 >= 186.01 (尾盘>=182.55)",
+      "trigger_price": 186.01,
+      "tail_trigger_price": 182.55,
       "sell_fraction": 0.65,
       "allow_extended_hours": false,
       "t1_locked_today": false
