@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:35:18 CST",
+  "updated_at": "2026-12-30 15:05:59 CST",
   "active_order_count": 17,
   "orders": [
     {
@@ -139,8 +139,8 @@
       "ticker": "300760.SZ",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "RSI2 >= 86 or Bid1 <= 181.4708",
-      "trigger_price": 181.4708,
+      "trigger_cond": "RSI2 >= 86 or Bid1 <= 181.5005",
+      "trigger_price": 181.5005,
       "sell_fraction": 1.0,
       "allow_extended_hours": false,
       "t1_locked_today": false
