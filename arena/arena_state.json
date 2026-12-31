@@ -18,7 +18,7 @@
       "post_exit_chg_pct": 0.47,
       "mfe_missed_upside_pct": 0.85,
       "mae_avoided_drop_pct": -1.1,
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "market": "CN",
@@ -36,6 +36,24 @@
       "post_exit_chg_pct": 0.08,
       "mfe_missed_upside_pct": 0.45,
       "mae_avoided_drop_pct": -0.25,
+      "days_tracked": 1
+    },
+    {
+      "market": "US",
+      "ticker": "SPY",
+      "name": "标普500ETF",
+      "cabin": "LONG_CORE",
+      "exit_time": "2027-01-01 04:35:07",
+      "exit_date": "2026-12-31",
+      "exit_price": 723.17,
+      "realized_pnl_local": -5270.16,
+      "reason": "底仓跌破年线保护带 (723.17 < MA200*0.985=727.26)",
+      "max_price_after": 723.17,
+      "min_price_after": 723.17,
+      "latest_price": 723.17,
+      "post_exit_chg_pct": 0.0,
+      "mfe_missed_upside_pct": 0.0,
+      "mae_avoided_drop_pct": 0.0,
       "days_tracked": 0
     }
   ]
