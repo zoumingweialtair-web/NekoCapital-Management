@@ -14,8 +14,8 @@
       "reason": "虚拟限价挂单止盈：Bid1(185.01) >= 目标(182.75) 分批落袋65%余仓保本",
       "max_price_after": 186.58,
       "min_price_after": 182.97,
-      "latest_price": 186.03,
-      "post_exit_chg_pct": 0.55,
+      "latest_price": 185.88,
+      "post_exit_chg_pct": 0.47,
       "mfe_missed_upside_pct": 0.85,
       "mae_avoided_drop_pct": -1.1,
       "days_tracked": 1
@@ -32,8 +32,8 @@
       "reason": "接针余仓追踪止盈：Bid1=185.74 (MA5=183.7, RSI2=89.0)",
       "max_price_after": 186.58,
       "min_price_after": 185.28,
-      "latest_price": 186.03,
-      "post_exit_chg_pct": 0.16,
+      "latest_price": 185.88,
+      "post_exit_chg_pct": 0.08,
       "mfe_missed_upside_pct": 0.45,
       "mae_avoided_drop_pct": -0.25,
       "days_tracked": 0
