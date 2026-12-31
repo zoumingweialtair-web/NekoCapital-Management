@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 13:21:03 CST",
-  "active_order_count": 15,
+  "updated_at": "2026-12-31 14:35:25 CST",
+  "active_order_count": 16,
   "orders": [
     {
       "order_id": "STOP_US_MA",
@@ -118,6 +118,19 @@
       "sell_fraction": 1.0,
       "allow_extended_hours": false,
       "t1_locked_today": false
+    },
+    {
+      "order_id": "STOP_CN_600036.SS",
+      "type": "RESTING_HARD_STOP",
+      "market": "CN",
+      "ticker": "600036.SS",
+      "cabin": "LONG_CORE",
+      "action": "SELL",
+      "trigger_cond": "Bid1 <= 39.53",
+      "trigger_price": 39.53,
+      "sell_fraction": 1.0,
+      "allow_extended_hours": false,
+      "t1_locked_today": true
     },
     {
       "order_id": "GAP_WATCH_US_BRK-B",

@@ -472,7 +472,7 @@
       "currency": "CNY",
       "symbol": "¥",
       "initial_capital": 1000000.0,
-      "cash": 262686.33,
+      "cash": 168316.6,
       "peak_equity": 1007686.2,
       "max_drawdown_pct": -0.61,
       "positions": {
@@ -545,6 +545,25 @@
           "chandelier_exit_local": 49.9,
           "thesis": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)",
           "breakeven_ratcheted": true
+        },
+        "600036.SS": {
+          "ticker": "600036.SS",
+          "name": "招商银行",
+          "market": "CN",
+          "cabin": "LONG_CORE",
+          "currency": "CNY",
+          "shares": 2100.0,
+          "avg_price_local": 44.92,
+          "cost_total_local": 94369.73,
+          "last_buy_trading_date": "2026-12-31",
+          "t_plus_1_locked_on": "2026-12-31",
+          "stop_loss_local": 39.53,
+          "stop_25atr_local": 43.27,
+          "take_profit_ma5_local": 44.66,
+          "chandelier_exit_local": 43.41,
+          "partial_tp_done": false,
+          "breakeven_ratcheted": false,
+          "thesis": "夏普四因子(1.38)领跑且年线上+11.9% | 1/ATR风险平价=9.6%(ATR%=1.47%, maxCorr=0.52, volScale=1.00)"
         }
       },
       "trade_history": [
@@ -671,6 +690,26 @@
           "net_cash_change_local": 18557.28,
           "realized_pnl_local": 379.01,
           "reason": "接针余仓追踪止盈：Bid1=185.74 (MA5=183.7, RSI2=89.0)"
+        },
+        {
+          "time": "2026-12-31 14:35:18",
+          "trading_date": "2026-12-31",
+          "window_phase": "🟢A股尾盘决断窗(14:35-15:05)",
+          "exec_mode": "ASK1_COUNTERPARTY",
+          "action": "BUY",
+          "ticker": "600036.SS",
+          "name": "招商银行",
+          "cabin": "LONG_CORE",
+          "shares": 2100.0,
+          "price_local": 44.92,
+          "bid1_at_fill": 44.91,
+          "ask1_at_fill": 44.92,
+          "spread_pct_at_fill": 0.0223,
+          "currency": "CNY",
+          "gross_local": 94332.0,
+          "fee_local": 37.73,
+          "net_cash_change_local": -94369.73,
+          "reason": "夏普四因子(1.38)领跑且年线上+11.9% | 1/ATR风险平价=9.6%(ATR%=1.47%, maxCorr=0.52, volScale=1.00)"
         }
       ],
       "nav_snapshots": [
@@ -799,6 +838,13 @@
           "nav": 1.0033,
           "cash_and_reservoir_pct": 75.0,
           "note": "本机15s盘口成交x1"
+        },
+        {
+          "time": "2026-12-31 14:35:19",
+          "total_equity": 1003651.7,
+          "nav": 1.0037,
+          "cash_and_reservoir_pct": 65.6,
+          "note": "BUY 600036.SS (夏普四因子(1.38)领跑且年线上+11.9% )"
         }
       ]
     },
@@ -953,6 +999,7 @@
     "HK_TAIL_2026-12-30": "2026-12-30 15:35:14",
     "ASIA_CLOSE_REPORT_2026-12-30": "2026-12-30 16:08:14",
     "US_TAIL_2026-12-30": "2026-12-31 04:35:12",
-    "US_CLOSE_REPORT_2026-12-30": "2026-12-31 05:05:13"
+    "US_CLOSE_REPORT_2026-12-30": "2026-12-31 05:05:13",
+    "CN_TAIL_2026-12-31": "2026-12-31 14:35:16"
   }
 }
