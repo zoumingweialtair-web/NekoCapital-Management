@@ -12,13 +12,31 @@
       "exit_price": 185.01,
       "realized_pnl_local": 918.25,
       "reason": "虚拟限价挂单止盈：Bid1(185.01) >= 目标(182.75) 分批落袋65%余仓保本",
-      "max_price_after": 185.27,
-      "min_price_after": 185.01,
-      "latest_price": 185.27,
-      "post_exit_chg_pct": 0.14,
-      "mfe_missed_upside_pct": 0.14,
-      "mae_avoided_drop_pct": 0.0,
+      "max_price_after": 185.97,
+      "min_price_after": 182.97,
+      "latest_price": 185.97,
+      "post_exit_chg_pct": 0.52,
+      "mfe_missed_upside_pct": 0.52,
+      "mae_avoided_drop_pct": -1.1,
       "days_tracked": 1
+    },
+    {
+      "market": "CN",
+      "ticker": "300760.SZ",
+      "name": "迈瑞医疗",
+      "cabin": "SHORT_DIP",
+      "exit_time": "2026-12-31 13:21:02",
+      "exit_date": "2026-12-31",
+      "exit_price": 185.74,
+      "realized_pnl_local": 379.01,
+      "reason": "接针余仓追踪止盈：Bid1=185.74 (MA5=183.7, RSI2=89.0)",
+      "max_price_after": 185.74,
+      "min_price_after": 185.74,
+      "latest_price": 185.74,
+      "post_exit_chg_pct": 0.0,
+      "mfe_missed_upside_pct": 0.0,
+      "mae_avoided_drop_pct": 0.0,
+      "days_tracked": 0
     }
   ]
 }

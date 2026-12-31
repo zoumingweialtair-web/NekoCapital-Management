@@ -456,6 +456,13 @@
           "nav": 0.9945,
           "cash_and_reservoir_pct": 38.5,
           "note": "🌎 猫粮守护一号(v3.5) · 美股收盘暨三账户日终赛马总报 "
+        },
+        {
+          "time": "2026-12-31 13:21:03",
+          "total_equity": 994457.2,
+          "nav": 0.9945,
+          "cash_and_reservoir_pct": 38.5,
+          "note": "本机15s盘口成交x1"
         }
       ]
     },
@@ -465,7 +472,7 @@
       "currency": "CNY",
       "symbol": "¥",
       "initial_capital": 1000000.0,
-      "cash": 244129.05,
+      "cash": 262686.33,
       "peak_equity": 1007686.2,
       "max_drawdown_pct": -0.61,
       "positions": {
@@ -537,25 +544,6 @@
           "take_profit_ma5_local": 50.08,
           "chandelier_exit_local": 49.9,
           "thesis": "14:50尾盘确认：年线上+6.8%且复合动量+18.0%领跑A股池，7.5%高股息底仓(CN_DIV同簇合计16%<=25%)",
-          "breakeven_ratcheted": true
-        },
-        "300760.SZ": {
-          "ticker": "300760.SZ",
-          "name": "迈瑞医疗",
-          "market": "CN",
-          "cabin": "SHORT_DIP",
-          "currency": "CNY",
-          "shares": 100.0,
-          "avg_price_local": 181.71,
-          "cost_total_local": 18178.27,
-          "last_buy_trading_date": "2026-12-17",
-          "t_plus_1_locked_on": "2026-12-17",
-          "stop_loss_local": 181.98,
-          "stop_25atr_local": 170.56,
-          "take_profit_ma5_local": 184.78,
-          "chandelier_exit_local": 176.94,
-          "thesis": "14:50尾盘确认急跌买点：年线上+11.4%且RSI(2)=8.3<=10超卖接针，反弹站回MA5(¥184.75)即止盈",
-          "partial_tp_done": true,
           "breakeven_ratcheted": true
         }
       },
@@ -661,6 +649,28 @@
           "net_cash_change_local": 55453.05,
           "realized_pnl_local": 918.25,
           "reason": "虚拟限价挂单止盈：Bid1(185.01) >= 目标(182.75) 分批落袋65%余仓保本"
+        },
+        {
+          "time": "2026-12-31 13:21:02",
+          "trading_date": "2026-12-31",
+          "window_phase": "🟢A股盘中连续竞价",
+          "exec_mode": "BID1_COUNTERPARTY",
+          "action": "SELL",
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "cabin": "SHORT_DIP",
+          "shares": 100.0,
+          "sold_all": true,
+          "price_local": 185.74,
+          "bid1_at_fill": 185.74,
+          "ask1_at_fill": 185.92,
+          "spread_pct_at_fill": 0.0968,
+          "currency": "CNY",
+          "gross_local": 18574.0,
+          "fee_local": 16.72,
+          "net_cash_change_local": 18557.28,
+          "realized_pnl_local": 379.01,
+          "reason": "接针余仓追踪止盈：Bid1=185.74 (MA5=183.7, RSI2=89.0)"
         }
       ],
       "nav_snapshots": [
@@ -775,6 +785,20 @@
           "nav": 1.0057,
           "cash_and_reservoir_pct": 73.0,
           "note": "🌎 猫粮守护一号(v3.5) · 美股收盘暨三账户日终赛马总报 "
+        },
+        {
+          "time": "2026-12-31 13:21:03",
+          "total_equity": 1003296.43,
+          "nav": 1.0033,
+          "cash_and_reservoir_pct": 75.1,
+          "note": "SELL 300760.SZ (接针余仓追踪止盈：Bid1=185.74 (MA)"
+        },
+        {
+          "time": "2026-12-31 13:21:03",
+          "total_equity": 1003315.43,
+          "nav": 1.0033,
+          "cash_and_reservoir_pct": 75.0,
+          "note": "本机15s盘口成交x1"
         }
       ]
     },
@@ -901,6 +925,13 @@
           "nav": 1.0026,
           "cash_and_reservoir_pct": 100.0,
           "note": "🌎 猫粮守护一号(v3.5) · 美股收盘暨三账户日终赛马总报 "
+        },
+        {
+          "time": "2026-12-31 13:21:03",
+          "total_equity": 1003080.14,
+          "nav": 1.0031,
+          "cash_and_reservoir_pct": 100.0,
+          "note": "本机15s盘口成交x1"
         }
       ]
     }
