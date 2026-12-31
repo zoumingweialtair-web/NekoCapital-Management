@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 04:35:53 CST",
+  "updated_at": "2027-01-01 05:05:11 CST",
   "active_order_count": 18,
   "orders": [
     {
@@ -100,9 +100,9 @@
       "ticker": "AAPL",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 >= 341.98",
-      "trigger_price": 341.98,
-      "tail_trigger_price": 341.98,
+      "trigger_cond": "Bid1 >= 342.03",
+      "trigger_price": 342.03,
+      "tail_trigger_price": 342.03,
       "sell_fraction": 0.65,
       "allow_extended_hours": true,
       "t1_locked_today": false
@@ -127,9 +127,9 @@
       "ticker": "AMZN",
       "cabin": "SHORT_DIP",
       "action": "SELL",
-      "trigger_cond": "Bid1 >= 272.83",
-      "trigger_price": 272.83,
-      "tail_trigger_price": 272.83,
+      "trigger_cond": "Bid1 >= 272.82",
+      "trigger_price": 272.82,
+      "tail_trigger_price": 272.82,
       "sell_fraction": 0.65,
       "allow_extended_hours": true,
       "t1_locked_today": false
