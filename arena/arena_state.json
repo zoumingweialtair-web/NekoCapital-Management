@@ -18,7 +18,7 @@
       "post_exit_chg_pct": 0.47,
       "mfe_missed_upside_pct": 0.85,
       "mae_avoided_drop_pct": -1.1,
-      "days_tracked": 2
+      "days_tracked": 3
     },
     {
       "market": "CN",
@@ -36,7 +36,7 @@
       "post_exit_chg_pct": 0.08,
       "mfe_missed_upside_pct": 0.45,
       "mae_avoided_drop_pct": -0.25,
-      "days_tracked": 1
+      "days_tracked": 2
     },
     {
       "market": "US",
@@ -54,7 +54,7 @@
       "post_exit_chg_pct": 0.03,
       "mfe_missed_upside_pct": 0.03,
       "mae_avoided_drop_pct": -0.16,
-      "days_tracked": 1
+      "days_tracked": 2
     }
   ]
 }
