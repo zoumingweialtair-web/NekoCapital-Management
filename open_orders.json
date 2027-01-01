@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:05:11 CST",
+  "updated_at": "2027-01-01 10:43:31 CST",
   "active_order_count": 18,
   "orders": [
     {
@@ -193,10 +193,10 @@
       "ticker": "COST",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "1010.6 <= Ask1 <= 1036.07 & Spread<=0.25%",
-      "buy_zone_low": 1010.6,
-      "buy_zone_high": 1036.07,
-      "ref_prev_close": 1053.83,
+      "trigger_cond": "1008.14 <= Ask1 <= 1033.61 & Spread<=0.25%",
+      "buy_zone_low": 1008.14,
+      "buy_zone_high": 1033.61,
+      "ref_prev_close": 1051.37,
       "ref_atr14": 15.44,
       "allow_extended_hours": true
     },
@@ -207,10 +207,10 @@
       "ticker": "WMT",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "117.95 <= Ask1 <= 121.1 & Spread<=0.25%",
-      "buy_zone_low": 117.95,
-      "buy_zone_high": 121.1,
-      "ref_prev_close": 123.3,
+      "trigger_cond": "117.86 <= Ask1 <= 121.01 & Spread<=0.25%",
+      "buy_zone_low": 117.86,
+      "buy_zone_high": 121.01,
+      "ref_prev_close": 123.21,
       "ref_atr14": 1.91,
       "allow_extended_hours": true
     },
@@ -221,10 +221,10 @@
       "ticker": "SPGI",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "447.4 <= Ask1 <= 460.56 & Spread<=0.25%",
-      "buy_zone_low": 447.4,
-      "buy_zone_high": 460.56,
-      "ref_prev_close": 469.74,
+      "trigger_cond": "444.42 <= Ask1 <= 457.58 & Spread<=0.25%",
+      "buy_zone_low": 444.42,
+      "buy_zone_high": 457.58,
+      "ref_prev_close": 466.76,
       "ref_atr14": 7.98,
       "allow_extended_hours": true
     },
@@ -235,10 +235,10 @@
       "ticker": "MSFT",
       "cabin": "GAP_FADE",
       "action": "BUY",
-      "trigger_cond": "433.53 <= Ask1 <= 450.41 & Spread<=0.25%",
-      "buy_zone_low": 433.53,
-      "buy_zone_high": 450.41,
-      "ref_prev_close": 462.17,
+      "trigger_cond": "428.67 <= Ask1 <= 445.55 & Spread<=0.25%",
+      "buy_zone_low": 428.67,
+      "buy_zone_high": 445.55,
+      "ref_prev_close": 457.31,
       "ref_atr14": 10.23,
       "allow_extended_hours": true
     }

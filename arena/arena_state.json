@@ -48,12 +48,12 @@
       "exit_price": 723.17,
       "realized_pnl_local": -5270.16,
       "reason": "底仓跌破年线保护带 (723.17 < MA200*0.985=727.26)",
-      "max_price_after": 723.38,
-      "min_price_after": 722.56,
-      "latest_price": 723.38,
+      "max_price_after": 723.41,
+      "min_price_after": 722.03,
+      "latest_price": 723.41,
       "post_exit_chg_pct": 0.03,
       "mfe_missed_upside_pct": 0.03,
-      "mae_avoided_drop_pct": -0.08,
+      "mae_avoided_drop_pct": -0.16,
       "days_tracked": 1
     }
   ]
